@@ -1,9 +1,12 @@
 
-La pantalla presenta dos campos de texto, uno para el nombre de Usuario y otro para la Contraseña, un botón Login y un botón Recuperar contraseña.
-•	Es obligatorio que Usuario y Contraseña contengan información.
-•	El campo de nombre de Usuario acepta caracteres alfanuméricos y máximo 10 caracteres.
-•	El campo de Contraseña acepta caracteres alfanuméricos y caracteres especiales, debe ser mínimo de 6 caracteres y máximo de 16 caracteres.</p>
-******
-•	La contraseña introducida se visualiza con asteriscos por seguridad.
-•	Adicionalmente, el usuario deberá dar clic en el botón Login para que el sistema realice las validaciones necesarias y le autorice o no el acceso al sistema.
-•	En caso de que el usuario no recuerde su nombre de Usuario y/o Contraseña, deberá dar clic en el botón Recuperar contraseña Para que el usuario pueda ser direccionado a la pantalla 03- Recuperar contraseña.
+This is based on [data-markdown](https://gist.github.com/1343518) from [Paul Irish](https://github.com/paulirish) modified to use [marked](https://github.com/chjj/marked) to support [Github Flavoured Markdown](https://help.github.com/articles/github-flavored-markdown). Sensitive to indentation (avoid mixing tabs and spaces) and line breaks (avoid consecutive breaks).
+
+```html
+<section data-markdown>
+	<script type="text/template">
+		## Page title
+
+		A paragraph with some text and a [link](http://hakim.se).
+	</script>
+</section>
+```
