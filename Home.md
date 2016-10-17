@@ -1,3 +1,6 @@
+Body {
+background: #fff;
+}
 La pantalla presenta dos campos de texto, uno para el nombre de Usuario y otro para la Contraseña, un botón Login y un botón Recuperar contraseña.
 •	Es obligatorio que Usuario y Contraseña contengan información.
 •	El campo de nombre de Usuario acepta caracteres alfanuméricos y máximo 10 caracteres.
