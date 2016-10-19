@@ -1,4 +1,4 @@
-#Pantalla Login Administrador
+#Pantalla Login Administrador#
 ##Nivel de usuario: Administrador
 ###Descripción Funcional
 *****
