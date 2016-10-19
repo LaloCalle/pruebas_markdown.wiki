@@ -17,7 +17,7 @@
 <p>o	Mostrará alerta si los campos Fecha de Nacimiento y Teléfono si excede el límite permitido de caracteres.</p>
 <p>•	Para retroceder en el registro del cliente, el administrador deberá dar clic en el botón Anterior. Mostrará Pantalla Perfil de Usuario 07</p>
 ***
-![Pantalla 08 Agregar Usuario (Detalles)](pictures/avatar.png "titulo")
+![Pantalla 08 Agregar Usuario (Detalles)](pictures/avatar.png "Pantalla 08 Agregar Usuario (Detalles)")
 ***
 ###Consideraciones:###
 <p>•	Esta pantalla tendrá un botón de Siguiente que hará la validaciones necesarias y si todo fue correcto direccionará a la pantalla 09 - Dirección.</p>
