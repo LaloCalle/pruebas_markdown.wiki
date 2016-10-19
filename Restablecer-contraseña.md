@@ -16,3 +16,4 @@
 <p>•	Si el usuario da clic en el botón Restablecer e ingresó información en el campo E-mail sin formato de correo electrónico, se mostrará una notificación indicando que debe ingresar un correo electrónico válido.</p>
 <p>•	Si el usuario da clic en el botón Restablecer e ingresó un correo electrónico que no coincida con alguno previamente registrado, se mostrará una notificación indicando que el correo electrónico ingresado no está registrado.</p>
 <p>•	Si el usuario da clic en el botón Restablecer e ingresó un correo electrónico válido se le enviará un vínculo que tendrá una llave única asignada a ese correo electrónico, el vínculo lo direccionará a la pantalla.</p>
+<p>•	Si el usuario ingresa correctamente los datos, el sistema hará login automáticamente y pasará a la pantalla principal del sistema de acuerdo a su perfil de usuario sin mostrar alguna notificación.</p>
