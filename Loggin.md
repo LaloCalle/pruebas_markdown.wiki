@@ -2,7 +2,7 @@
 ##Nivel de usuario: Administrador
 ###Descripción Funcional
 *****
-La pantalla presenta dos campos de texto, uno para el nombre de Usuario y otro para la Contraseña, un botón Login y un botón Recuperar contraseña.</>
+La pantalla presenta dos campos de texto, uno para el nombre de Usuario y otro para la Contraseña, un botón Login y un botón Recuperar contraseña.</p>
 •	Es obligatorio que Usuario y Contraseña contengan información.
 •	El campo de nombre de Usuario acepta caracteres alfanuméricos y máximo 10 caracteres.
 •	El campo de Contraseña acepta caracteres alfanuméricos y caracteres especiales, debe ser mínimo de 6 caracteres y máximo de 16 caracteres.
