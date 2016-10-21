@@ -1,4 +1,4 @@
-#Pantalla Recuperar contraseña
+<center>#Pantalla Recuperar contraseña</center>
 ##Nivel de usuario: Administrador
 ###Descripción Funcional###
 <p>La pantalla 03 – Recuperación de contraseña presenta un campo de texto para el correo electrónico del usuario:</p>
