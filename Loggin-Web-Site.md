@@ -18,4 +18,4 @@
 <p>•	Si el usuario da clic en el botón Login e ingresó información errónea, se mostrará una notificación indicando que los datos ingresados son incorrectos.</p>
 <p>•	Si el usuario da clic en el botón Recuperar Contraseña El sistema lo direccionará a la pantalla 3- Recuperar contraseña.</p>
 
-[Recuperar contraseña](
+[Recuperar contraseña](https://github.com/LaloCalle/pruebas_markdown/wiki/Recuperar-Contrase%C3%B1a)
