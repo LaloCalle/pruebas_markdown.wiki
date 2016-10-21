@@ -18,4 +18,4 @@ La pantalla presenta dos campos de texto, uno para el nombre de Usuario y otro p
 <p>•	Si el usuario da clic en el botón Login e ingresó información que supera el máximo de caracteres en alguno de los campos, se mostrará una notificación indicando en que campo ha superado el máximo de caracteres.</p>
 <p>•	Si el usuario da clic en el botón Login e ingresó información errónea, se mostrará una notificación indicando que los datos ingresados son incorrectos.</p>
 <p>•	Si el usuario da clic en el botón Recuperar Contraseña El sistema lo direccionará a la pantalla 03- Recuperar contraseña.</p>
-[Loggin WebSite!](www.github.com)
+[Loggin WebSite!](https://github.com/LaloCalle/pruebas_markdown/wiki/Loggin-Web-Site)
